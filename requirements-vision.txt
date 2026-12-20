@@ -1,0 +1,4 @@
+# Optional camera support, intended for Python 3.11 or 3.12.
+mediapipe==0.10.21
+opencv-contrib-python>=4.8,<4.12
+
